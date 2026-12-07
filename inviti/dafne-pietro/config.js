@@ -63,12 +63,11 @@ const INVITO_CONFIG = {
   ========================= */
 
   dresscode: {
-    attivo: false,
-
-    titolo: "Dress code",
-    testo: "",
-    immagine: "dresscode.jpg"
-  },
+  attivo: true,
+  titolo: "Dove parcheggiare",
+  testo: "Per vostra comodità, è disponibile un ampio parcheggio presso l'ARCI Benassi di Bologna.",
+  immagine: "dresscode.jpg"
+},
 
 
   /* =========================
@@ -194,10 +193,10 @@ const INVITO_CONFIG = {
     },
 
     dresscode: {
-      attivo: false,
-      testo: "Dress code",
-      icona: "icons/dresscode.png"
-    },
+  attivo: true,
+  testo: "Parcheggio",
+  icona: "icons/dresscode.png"
+},
 
     foto: {
       attivo: false
