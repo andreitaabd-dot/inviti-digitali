@@ -1,34 +1,34 @@
-
 const INVITO_CONFIG = {
 
   /* =========================
      DATOS DEL EVENTO
   ========================= */
 
-  tipoEvento: "cumpleanos",
+  tipoEvento: "navidad",
 
   nomeFesteggiato: "Adriana",
-  eta: "42 años",
+  eta: "",
 
-  titolo: "¡Adris celebra sus 42 años!",
-  //sottotitolo: "¡Estás invitado a celebrar conmigo!",
+  titolo: "¡Fiesta de Navidad!",
 
-  //descrizione1: "Con mucha alegría quiero compartir contigo",
-  //descrizione2: "una noche especial llena de música, risas y diversión.",
+  sottotitolo: "¡Celebremos juntos la magia de la Navidad!",
 
-  giorno: "24",
-  mese: "Octubre",
+  descrizione1: "Una noche llena de magia, alegría y momentos especiales.",
+  descrizione2: "¡Ven a compartir conmigo una Navidad inolvidable!",
+
+  giorno: "15",
+  mese: "Diciembre",
   anno: "2026",
-  giornoSettimana: "Sábado",
-  ora: "8:00 p. m.",
+  giornoSettimana: "Martes",
+  ora: "6:00 p. m.",
 
-  testoFinale: "¡Te espero!",
+  testoFinale: "¡Te espero para celebrar juntos!",
 
   /* =========================
      LUGAR / MAPA
   ========================= */
 
-  luogoNome: "Patio de la abu Paty",
+  luogoNome: "Sala de la abu Paty",
   indirizzoMaps: "La Gruta 305, Selva Alegre, Cercado, Arequipa, Perú",
 
   /* =========================
@@ -37,7 +37,7 @@ const INVITO_CONFIG = {
 
   whatsappNumero: "51989339190",
 
-  whatsappMessaggio: "¡Hola, Adris! Confirmo mi asistencia a tu cumpleaños de 42 años el sábado 24 de octubre a las 8:00 p. m. ¡Nos vemos!",
+  whatsappMessaggio: "¡Hola, Adriana! 🎄 Confirmo mi asistencia a la fiesta de Navidad ¡Nos vemos para celebrar juntos! ❤️",
 
   /* =========================
      GUARDAR FECHA / CALENDARIO
@@ -45,22 +45,22 @@ const INVITO_CONFIG = {
 
   calendario: {
     attivo: true,
-    titolo: "Cumpleaños 42 de Adris",
-    descrizione: "Celebración en La casa del Abu Paty.",
-    inizio: "20261024T200000",
+    titolo: "Fiesta de Navidad con Adriana",
+    descrizione: "Celebración navideña en la Sala de la abu Paty. Código de vestimenta: rojo, verde o dorado, con vincha navideña.",
+    inizio: "20261215T180000",
 
-    // Fin provisional: no tenemos la hora de finalización.
-    fine: "20261024T235900"
+    // Hora de finalización provisional
+    fine: "20261215T235900"
   },
 
   /* =========================
-     DRESS CODE - DESACTIVADO
+     DRESS CODE
   ========================= */
 
   dresscode: {
-    attivo: false,
-    titolo: "Código de vestimenta",
-    testo: "",
+    attivo: true,
+    titolo: "Dresscode",
+    testo: "¡Ven con tu mejor look navideño! 🎄 Viste de rojo, verde o dorado y no olvides tu vincha navideña.",
     immagine: "dresscode.jpg"
   },
 
@@ -71,7 +71,7 @@ const INVITO_CONFIG = {
   foto: {
     attivo: false,
     titolo: "Fotos de la fiesta",
-    testo: "Comparte tus fotos y videos de nuestra celebración",
+    testo: "",
     link: ""
   },
 
@@ -83,11 +83,9 @@ const INVITO_CONFIG = {
     sfondoCover: "bg-cover.jpg",
     sfondoInvito: "bg-invito.jpg",
     envelope: "envelope.png",
-    decorazioneTop: "personaggio.png",
+    //decorazioneTop: "personaggio.png",
     preview: "preview.jpg",
     musica: "music.mp3"
-
-    // musica: "" // Para invitaciones sin música.
   },
 
   /* =========================
@@ -96,9 +94,7 @@ const INVITO_CONFIG = {
 
   introVideo: {
     attivo: false,
-   // file: "intro.mp4"
-
-    // file: "" // Para invitaciones sin video.
+    file: ""
   },
 
   /* =========================
@@ -109,7 +105,7 @@ const INVITO_CONFIG = {
     testoBottoneApri: "Abrir invitación",
 
     decorazioneTop: {
-      attiva: true,
+      attiva: false,
       immagine: "personaggio.png",
       width: "150px",
       top: "1px",
@@ -118,7 +114,7 @@ const INVITO_CONFIG = {
 
     envelope: {
       immagine: "envelope.png",
-      width: "260px"
+      width: "280px"
     }
   },
 
@@ -131,21 +127,13 @@ const INVITO_CONFIG = {
     file: "music.mp3",
     mostraIconaAudio: true,
     icona: "🔊"
-
-    // La indicación de audio usa texto en script.js.
-    // No admite PNG directamente.
   },
 
   /* =========================
      EFECTOS ANIMADOS
   ========================= */
 
-  effetti: ["confetti", "sparkles"],
-
-  // Altre opzioni disponibili:
-  // effetti: ["balloons"],
-  // effetti: ["disco"],
-  // effetti: [], // Sin efectos.
+  effetti: ["sparkles"],
 
   /* =========================
      BOTONES / ICONOS PNG
@@ -157,26 +145,23 @@ const INVITO_CONFIG = {
       attivo: true,
       testo: "Confirmar asistencia",
       icona: "icons/conferma.png"
-      // emoji: "📞"
     },
 
     maps: {
       attivo: true,
       testo: "Cómo llegar",
       icona: "icons/mappa.png"
-      // emoji: "📍"
     },
 
     calendario: {
       attivo: true,
       testo: "Guardar fecha",
       icona: "icons/calendario.png"
-      // emoji: "📅"
     },
 
     dresscode: {
-      attivo: false,
-      testo: "Código de vestimenta",
+      attivo: true,
+      testo: "Dresscode",
       icona: "icons/dresscode.png"
     },
 
@@ -184,50 +169,37 @@ const INVITO_CONFIG = {
       attivo: false,
       testo: "Fotos",
       icona: "icons/foto.png"
-      // emoji: "📸"
     }
   },
 
   /* =========================
-     TEMA GRÁFICO
-     ROJO / BLANCO / NEGRO
+     TEMA GRÁFICO NAVIDEÑO
+     ROJO / DORADO / NEGRO
   ========================= */
 
   tema: {
-    colorePrimario: "#C8142F",
-    coloreSecondario: "#181818",
-    coloreTesto: "#32131A",
+    colorePrimario: "#C8102E",
+    coloreSecondario: "#D4AF37",
+    coloreTesto: "#181818",
 
     coloreCard: "rgba(255,255,255,0.93)",
-    coloreCardBordo: "rgba(200,20,47,0.65)",
+    coloreCardBordo: "rgba(212,175,55,0.85)",
 
-    fontTitolo: "'Cormorant Garamond', serif",
+    fontTitolo: "'Great Vibes', cursive",
     fontTesto: "'Poppins', sans-serif",
 
-    grandezzaTitolo: "42px",
+    grandezzaTitolo: "46px",
     grandezzaNome: "34px"
   },
-
-  /*
-     FONT ALTERNATIVI
-
-     Elegante: 'Cinzel', serif
-     Lusso: 'Cormorant Garamond', serif
-     Moderno: 'Montserrat', sans-serif
-     Bambini: 'Quicksand', sans-serif
-     Principessa: 'Great Vibes', cursive
-     Romantico: 'Allura', cursive
-     Matrimonio: 'Alex Brush', cursive
-  */
 
   /* =========================
      WHATSAPP PREVIEW / META
   ========================= */
 
   meta: {
-    title: "¡Adriana!",
-    description: "Sábado 24 de octubre, 8:00 p. m. ¡Abre tu invitación y confirma tu asistencia!",
-    image: "https://invitiwow.com/inviti/adriana-42/preview.jpg?v=1",
+    title: "🎄 ¡Fiesta de Navidad! 🎀",
+    description: "Celebremos juntos la magia de la Navidad",
+     image: "https://invitiwow.com/inviti/adriana-42/preview.jpg?v=1",
     url: "https://invitiwow.com/inviti/adriana-42/"
   }
 };
