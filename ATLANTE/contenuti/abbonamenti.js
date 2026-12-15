@@ -382,7 +382,7 @@ window.registraSezione("abbonamenti", `
   </div>
 
   <img
-    src="assets/infografica-abbonamenti.png"
+    src="assets/infografica-abbonamenti.webp"
     alt="Confronto tra VIP, Elite e Turbo"
     loading="lazy"
   >
@@ -463,13 +463,12 @@ window.registraSezione("abbonamenti", `
       maggiore flessibilità e vantaggi extra.
     </p>
 
-    <div class="ab-price">
-      $250 <small>una tantum</small>
+    <div class="ab-price"> $119.97
+       <small>/mese</small>
     </div>
+
     <p>
-      Upgrade aggiuntivo,
-      mantenendo il canone Elite
-      di <strong>$119.97/mese</strong>.
+       $120 <strong>+ $250 de attivazione </strong> una tantum.
     </p>
 
     <div class="ab-metric">
