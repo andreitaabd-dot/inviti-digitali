@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta
+        content="Descubre Travel Advantage y The Travel Legends con Andrea: viajes, experiencias y nuevas posibilidades."
+        name="description" />
+    <title>Viaja ahorrando | Andrea · The Travel Legends</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="viaggi.css" rel="stylesheet" />
+    <script defer="" src="viaggi-es.js"></script>
+</head>
+
+<body class="travel-page">
+    <header class="site-header">
+        <div class="wrap nav"><a class="logo" href="#inizio">Andrea <span>| The Travel Legends</span></a>
+            <nav aria-label="Navegación" class="navlinks"><a href="#come-funziona">Cómo funciona</a><a
+                    href="#faq">FAQ</a><a href="#video-vip">Video</a><a href="#chi-sono">Quién soy</a></nav><a
+                class="btn btn-gold btn-small" href="#piani">Ver los planes <span aria-hidden="true">→</span></a>
+            <div class="language-switch">
+                <a class="" href="viaggia-risparmiando.html" lang="it">IT</a>
+                <a class="active" href="viaja-ahorrando.html" lang="es">ES</a>
+            </div>
+            <style>
+                .language-switch {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 4px;
+                    padding: 3px;
+                    border: 1px solid #c9a65d;
+                    border-radius: 6px;
+                    flex-shrink: 0;
+                }
+
+                .language-switch a {
+                    padding: 5px 9px;
+                    font-size: 12px;
+                    font-weight: 600;
+                    color: inherit;
+                    text-decoration: none;
+                    border-radius: 3px;
+                    transition: all 0.2s;
+                }
+
+                .language-switch a.active,
+                .language-switch a:hover {
+                    background: #c9a65d;
+                    color: #0e2234;
+                }
+            </style>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="inizio">
+            <div class="wrap hero-grid">
+                <div>
+                    <div class="eyebrow framed">LA PLATAFORMA DE RESERVAS DE VIAJES DE LA COMUNIDAD</div>
+                    <h1>Esos viajes que sigues posponiendo tienen un precio. Muchas veces <em>más bajo</em> del que
+                        tienes delante.</h1>
+                    <p>Travel Advantage es la plataforma privada de reservas que todos usamos en nuestra comunidad para
+                        pagar por nuestros viajes lo que realmente valen.</p>
+                    <p>Activa desde 2017, con más de 600.000 clientes en el mundo. Certificada ETOA, ATOUT FRANCE,
+                        IATA-TIDS. Fondo de garantía Allianz.</p>
+                </div>
+                <div id="video-vip">
+                    <div class="video-frame">
+                        <button aria-label="Reproducir el video Travel Advantage VIP" class="vip-cover" id="play-vip"
+                            style="
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    padding: 0;
+                    border: none;
+                    cursor: pointer;
+                    background: url('images/cover-presentazione-vip-it-es.png')
+                                center center / cover no-repeat;
+                    aspect-ratio: 16 / 9;
+                " type="button">
+                        </button>
+                    </div>
+                    <div class="center travel-space">
+                        <a class="btn btn-gold" href="#piani">
+                            Ver los planes VIP →
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="wrap travel-grid cols-4 travel-space travel-checks"><span>✓ Cancelación dentro de 14
+                    días*</span><span>✓ Gestión de la renovación</span><span>✓ Asistencia multilingüe</span><span>✓
+                    Ventajas reservadas a los miembros</span></div>
+        </section>
+        <section class="vip-certifications">
+            <div class="vip-certifications-grid">
+                <div class="vip-certification-item">
+                    <strong>2017</strong>
+                    <p>Año de fundación de Travel<br />Advantage.</p>
+                    <span>REGISTRADA EN ETOA</span>
+                </div>
+                <div class="vip-certification-item">
+                    <strong>2M+</strong>
+                    <p>Hoteles y resorts en todo el<br />mundo.</p>
+                    <span>MIEMBRO DE ATOUT FRANCE</span>
+                </div>
+                <div class="vip-certification-item">
+                    <strong>150%</strong>
+                    <p>Garantía del mejor precio<br />en internet.</p>
+                    <span>CERTIFICADA IATA-TIDS</span>
+                </div>
+                <div class="vip-certification-item">
+                    <strong>14 días</strong>
+                    <p>Garantía de reembolso total.<br />Sin condiciones adicionales.</p>
+                    <span>FONDO DE GARANTÍA ALLIANZ</span>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-certifications {
+                background: #f7f4ef;
+                padding: 75px 30px 85px;
+            }
+
+            .vip-certifications-grid {
+                max-width: 1200px;
+                margin: 0 auto;
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 40px;
+                text-align: center;
+            }
+
+            .vip-certification-item {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .vip-certification-item strong {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(42px, 4.5vw, 64px);
+                font-weight: 800;
+                line-height: 1.2;
+                color: #c9a65d;
+            }
+
+            .vip-certification-item p {
+                font-size: 16px;
+                line-height: 1.4;
+                color: #0e2234;
+                margin: 12px 0 40px;
+                flex-grow: 1;
+            }
+
+            .vip-certification-item span {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                background: #c9ad75;
+                color: #0e2234;
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                padding: 9px 5px;
+                border-radius: 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-certifications-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 35px 20px;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .vip-certifications {
+                    padding: 45px 15px;
+                }
+
+                .vip-certification-item strong {
+                    font-size: 38px;
+                }
+
+                .vip-certification-item p {
+                    font-size: 13px;
+                    margin-bottom: 20px;
+                }
+
+                .vip-certification-item span {
+                    font-size: 10px;
+                    letter-spacing: 0.8px;
+                }
+            }
+        </style>
+        <section class="section" id="">
+            <div class="wrap">
+                <h2 class="center">Un ejemplo concreto y actual.</h2>
+                <p class="lead center">El mismo hotel, el mismo día, las mismas condiciones. Qué cambia si reservas en
+                    Booking o en Travel Advantage.</p>
+                <article class="travel-card warm">
+                    <h3>Hotel de 3 estrellas en el centro de París</h3>
+                    <p>3 noches, 2 adultos, habitación doble. Comparación del 5 de junio de 2026, a las 17:15.</p><img
+                        alt="Capturas de la comparación histórica del Hotel Des Deux Continents" class="comparison-img"
+                        src="images/comparativo-parigi-es.webp" />
+                    <div class="travel-grid cols-2">
+                        <div>BOOKING.COM<strong class="travel-price">€1.240</strong></div>
+                        <div>TRAVEL ADVANTAGE<strong class="travel-price">€785</strong></div>
+                    </div>
+                    <h3 class="saving">Diferencia: €455 en un solo viaje</h3>
+                    <p>¿Qué haces con esos 455 euros que ya no tuviste que pagar a Booking? Una noche más en el mismo
+                        hotel. Una buena cena en un restaurante que guardaste en Instagram hace un año. Una experiencia
+                        local que habías descartado pensando «quizás la próxima vez». O simplemente los dejas en tu
+                        cuenta, porque te sentirás menos culpable la próxima vez que organices algo.</p>
+                    <small>Nota: los ahorros mostrados son ejemplos representativos. Varían significativamente según el
+                        destino, las fechas, la disponibilidad y la época del año. No constituyen una garantía de ahorro
+                        fijo.</small>
+                </article>
+            </div>
+        </section>
+        <section class="section warm" id="come-funziona">
+            <div class="wrap">
+                <h2 class="center">Tres cosas que debes saber antes de entrar en detalles</h2>
+                <p class="lead center">Lo que te contamos aquí no es un folleto. Es lo que decimos a quienes nos
+                    preguntan «pero, al final, ¿qué es?»</p>
+                <div class="travel-grid cols-3">
+                    <article class="travel-card">
+                        <div class="travel-num">1</div>
+                        <h3>Una plataforma de viajes real</h3>
+                        <p>Hoteles, resorts, vuelos, alquiler de autos, actividades y traslados privados. Más de 2
+                            millones de alojamientos en todo el mundo. También tienes acceso a eSIM para celulares,
+                            visas turísticas, seguros médicos y de cancelación de viajes. Una plataforma todo en uno, no
+                            un «club de descuentos» genérico.</p>
+                    </article>
+                    <article class="travel-card">
+                        <div class="travel-num">2</div>
+                        <h3>Privada, de acceso limitado</h3>
+                        <p>Se accede mediante una membresía. Funciona como Netflix o Amazon Prime, pero para viajes:
+                            pagas una pequeña cuota y accedes a un mundo que quienes no son miembros no ven. Nada
+                            misterioso, simplemente un modelo comercial diferente al de Booking.</p>
+                    </article>
+                    <article class="travel-card">
+                        <div class="travel-num">3</div>
+                        <h3>Tarifas reservadas en hoteles y resorts</h3>
+                        <p>En hoteles y resorts los precios son significativamente más bajos que en las plataformas
+                            públicas, porque el mecanismo de compra es diferente. Te lo explicamos en los próximos
+                            párrafos, sin ocultar nada. Entenderlo es lo más importante: cuando lo conoces, reconoces su
+                            verdadero valor.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="vip-price-explanation">
+            <div class="wrap">
+                <h2 class="center">
+                    Por qué los precios son diferentes (la explicación sencilla)
+                </h2>
+                <p class="vip-price-subtitle">
+                    Entender esto es lo más importante de la página. De aquí parte todo el valor.
+                </p>
+                <div class="vip-price-grid">
+                    <!-- Piattaforme pubbliche -->
+                    <article class="vip-price-card">
+                        <h3>
+                            Booking, Expedia, Airbnb.<br />
+                            ¿Cómo funcionan?
+                        </h3>
+                        <p>
+                            Las plataformas públicas ganan dinero aplicando comisiones elevadas a las reservas. Tú pagas
+                            esa comisión dentro del precio final, aunque no lo notes.
+                        </p>
+                        <p>
+                            ¿Cuánto representa? Entre el 15% y el 30% del costo de una noche de hotel, según el
+                            alojamiento y la época.
+                        </p>
+                        <ul class="vip-price-arrows">
+                            <li>Tú pagas el sobreprecio.</li>
+                        </ul>
+                    </article>
+                    <!-- Travel Advantage -->
+                    <article class="vip-price-card">
+                        <h3>
+                            Travel Advantage funciona de otra manera.
+                        </h3>
+                        <p>
+                            Compra directamente a los proveedores (los mismos que venden a las grandes cadenas), aplica
+                            un margen comercial mínimo y se sostiene principalmente con la membresía mensual de sus
+                            miembros.
+                        </p>
+                        <p>
+                            Resultado: el precio que ves está muy cerca del costo real del proveedor. Sin la comisión
+                            inflada que pagas en otros lugares.
+                        </p>
+                        <ul class="vip-price-arrows">
+                            <li>
+                                Importante: el mecanismo de descuento se aplica solo a hoteles y resorts.
+                            </li>
+                            <li>
+                                En vuelos, traslados, autos y actividades, los precios siguen los del mercado de las
+                                compañías asociadas.
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-price-explanation {
+                background: #ffffff;
+                padding: 80px 20px;
+            }
+
+            .vip-price-explanation h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(28px, 3.2vw, 42px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #0e2234;
+                text-align: center;
+                margin: 0 0 20px;
+            }
+
+            .vip-price-subtitle {
+                text-align: center;
+                color: #626674;
+                font-size: 18px;
+                line-height: 1.5;
+                margin: 0 auto 65px;
+            }
+
+            .vip-price-grid {
+                display: grid;
+                grid-template-columns: 41fr 59fr;
+                gap: 55px;
+                max-width: 1100px;
+                margin: 0 auto;
+                align-items: stretch;
+            }
+
+            .vip-price-card {
+                background: #ffffff;
+                border: 1px solid #eeeeee;
+                border-radius: 14px;
+                padding: 45px 40px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.13);
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .vip-price-card h3 {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 23px;
+                font-weight: 700;
+                line-height: 1.25;
+                color: #0e2234;
+                margin: 0 0 32px;
+            }
+
+            .vip-price-card p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                line-height: 1.45;
+                color: #626674;
+                margin: 0 0 25px;
+            }
+
+            .vip-price-arrows {
+                list-style: none;
+                padding: 0;
+                margin: auto 0 0;
+                text-align: left;
+            }
+
+            .vip-price-arrows li {
+                position: relative;
+                padding-left: 30px;
+                margin-top: 20px;
+                font-family: 'Playfair Display', serif;
+                font-size: 19px;
+                line-height: 1.45;
+                color: #626674;
+            }
+
+            .vip-price-arrows li::before {
+                content: "➜";
+                position: absolute;
+                left: 0;
+                top: 0;
+                color: #c9a65d;
+                font-size: 22px;
+                font-weight: 700;
+            }
+
+            @media (max-width: 900px) {
+                .vip-price-grid {
+                    gap: 25px;
+                }
+
+                .vip-price-card {
+                    padding: 30px 25px;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .vip-price-explanation {
+                    padding: 50px 15px;
+                }
+
+                .vip-price-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .vip-price-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-price-card h3 {
+                    font-size: 21px;
+                }
+
+                .vip-price-card p,
+                .vip-price-arrows li {
+                    font-size: 16px;
+                }
+            }
+        </style>
+        <section class="vip-flow-section">
+            <div class="vip-flow-box">
+                <h3>EL PROCESO EN 4 PASOS</h3>
+                <div class="vip-flow-grid">
+                    <div class="vip-flow-item">
+                        <strong>1</strong>
+                        <p>
+                            Travel Advantage compra habitaciones directamente a proveedores mayoristas (wholesalers)
+                        </p>
+                    </div>
+                    <div class="vip-flow-item">
+                        <strong>2</strong>
+                        <p>
+                            Aplica un pequeño margen comercial, no una comisión inflada
+                        </p>
+                    </div>
+                    <div class="vip-flow-item">
+                        <strong>3</strong>
+                        <p>
+                            Se financia con la membresía mensual de sus miembros (modelo Netflix)
+                        </p>
+                    </div>
+                    <div class="vip-flow-item">
+                        <strong>4</strong>
+                        <p>
+                            Obtienes el precio final optimizado y, como cliente privado, el descuento
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-flow-section {
+                background: #ffffff;
+                padding: 0 25px 85px;
+            }
+
+            .vip-flow-box {
+                max-width: 1100px;
+                margin: 0 auto;
+                padding: 45px 35px 50px;
+                background: #10273d;
+                border: 1px solid #c9a65d;
+                border-radius: 16px;
+                box-shadow: 0 2px 7px rgba(0, 0, 0, 0.30);
+                text-align: center;
+                box-sizing: border-box;
+            }
+
+            .vip-flow-box h3 {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 24px;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                color: #c9a65d;
+                margin: 0 0 45px;
+            }
+
+            .vip-flow-grid {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 35px;
+                align-items: start;
+            }
+
+            .vip-flow-item strong {
+                display: block;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 1.2;
+                color: #c9a65d;
+                margin-bottom: 15px;
+            }
+
+            .vip-flow-item p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 19px;
+                font-weight: 400;
+                line-height: 1.35;
+                color: #d3dce5;
+                margin: 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-flow-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 35px;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .vip-flow-section {
+                    padding: 0 15px 50px;
+                }
+
+                .vip-flow-box {
+                    padding: 30px 20px;
+                }
+
+                .vip-flow-box h3 {
+                    font-size: 20px;
+                    margin-bottom: 30px;
+                }
+
+                .vip-flow-grid {
+                    grid-template-columns: 1fr;
+                    gap: 30px;
+                }
+
+                .vip-flow-item p {
+                    font-size: 17px;
+                }
+            }
+        </style>
+        <section class="vip-benefits-section">
+            <div class="wrap">
+                <h2>Qué incluye el Plan VIP</h2>
+                <p class="vip-benefits-subtitle">
+                    Exactamente todo lo que obtienes al activarlo.
+                </p>
+                <div class="vip-benefits-grid">
+                    <!-- A -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">A</span>
+                        <h3>Acceso a la plataforma</h3>
+                        <p>
+                            Más de 2 millones de alojamientos en todo el mundo. Hoteles, resorts, vuelos, actividades,
+                            alquiler de autos y traslados privados.<br />
+                            Además, puedes reservar visas turísticas, eSIM para celulares, seguros médicos y de viaje.
+                        </p>
+                    </article>
+                    <!-- B -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">B</span>
+                        <h3>Garantía del 150% del mejor precio</h3>
+                        <p>
+                            Si encuentras el mismo hotel a un precio inferior en una plataforma pública y en las mismas
+                            condiciones, Travel Advantage te reembolsa el 150% de la diferencia.
+                        </p>
+                    </article>
+                    <!-- C -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">C</span>
+                        <h3>Créditos de Viaje sin vencimiento</h3>
+                        <p>
+                            Cada viaje te regala algo para el siguiente. Es un mecanismo que funciona en segundo plano:
+                            reservas, acumulas créditos y los tienes listos para la próxima vez. No vencen, no tienen
+                            condiciones ocultas. La plataforma te recompensa por usarla.
+                        </p>
+                    </article>
+                    <!-- D -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">D</span>
+                        <h3>Pagos flexibles</h3>
+                        <p>
+                            Para adaptarse a tus necesidades, puedes pagar tus viajes en cuotas sin intereses a través
+                            de Klarna. Reserva hoy y paga en varias cuotas.
+                        </p>
+                    </article>
+                    <!-- E -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">E</span>
+                        <h3>Pagos en criptomonedas</h3>
+                        <p>
+                            Para quienes las usan: se aceptan stablecoins para las reservas, de forma segura y trazable.
+                            La plataforma mira hacia el futuro con la solidez del presente.
+                        </p>
+                    </article>
+                    <!-- F -->
+                    <article class="vip-benefit-card">
+                        <span class="vip-benefit-letter">F</span>
+                        <h3>Asistencia multilingüe 24/7</h3>
+                        <p>
+                            Cuando surge un imprevisto durante un viaje, lo último que quieres es escribir a un chatbot
+                            en inglés que no entiende el problema. La asistencia de Travel Advantage está a cargo de
+                            personas reales, en italiano, las 24 horas. Puedes contactarlas por chat, teléfono, correo o
+                            WhatsApp. Te responden rápidamente.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-benefits-section {
+                background: #f7f4ee;
+                padding: 80px 20px;
+                text-align: center;
+            }
+
+            .vip-benefits-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(28px, 3.2vw, 42px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #10273d;
+                margin: 0 0 18px;
+            }
+
+            .vip-benefits-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                line-height: 1.5;
+                color: #626674;
+                margin: 0 auto 65px;
+            }
+
+            .vip-benefits-grid {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 35px;
+                max-width: 1100px;
+                margin: 0 auto;
+                align-items: stretch;
+            }
+
+            .vip-benefit-card {
+                background: #ffffff;
+                border: none;
+                border-radius: 14px;
+                padding: 30px 22px 35px;
+                text-align: center;
+                box-shadow: none;
+                box-sizing: border-box;
+            }
+
+            .vip-benefit-letter {
+                display: block;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 30px;
+                font-weight: 700;
+                line-height: 1.2;
+                color: #c9a65d;
+                margin-bottom: 25px;
+            }
+
+            .vip-benefit-card h3 {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 21px;
+                font-weight: 700;
+                line-height: 1.25;
+                color: #10273d;
+                margin: 0 0 18px;
+            }
+
+            .vip-benefit-card p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 17px;
+                font-weight: 400;
+                line-height: 1.7;
+                color: #626674;
+                margin: 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-benefits-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 25px;
+                }
+            }
+
+            @media (max-width: 600px) {
+                .vip-benefits-section {
+                    padding: 50px 15px;
+                }
+
+                .vip-benefits-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-benefits-grid {
+                    grid-template-columns: 1fr;
+                    gap: 20px;
+                }
+
+                .vip-benefit-card {
+                    padding: 30px 25px;
+                }
+
+                .vip-benefit-card p {
+                    font-size: 16px;
+                }
+            }
+        </style>
+        <section class="vip-scenes-section">
+            <div class="wrap">
+                <h2>Qué cambia realmente una vez que eres miembro</h2>
+                <p class="vip-scenes-subtitle">
+                    Tres escenas de la vida real de los miembros de nuestra comunidad. Para que entiendas qué queremos
+                    decir con «viajar de otra manera».
+                </p>
+                <div class="vip-scenes-grid">
+                    <!-- Scena 1 -->
+                    <article class="vip-scene-card">
+                        <span class="vip-scene-label">Escena 1</span>
+                        <h3>
+                            Planificar sin<br />
+                            calculadora
+                        </h3>
+                        <p>
+                            Abres la plataforma, buscas el destino y eliges las fechas. El precio que ves es el que
+                            pagas. Nada de «si reservas ahora», «últimas 3 disponibles» o «otros 4 usuarios están viendo
+                            esta oferta». Abres, eliges y reservas. Así de simple.
+                        </p>
+                    </article>
+                    <!-- Scena 2 -->
+                    <article class="vip-scene-card">
+                        <span class="vip-scene-label">Escena 2</span>
+                        <h3>
+                            Decir que sí en lugar de<br />
+                            «a ver si podemos»
+                        </h3>
+                        <p>
+                            Ese fin de semana en Praga que tu mejor amigo te propuso para su cumpleaños. Ese destino con
+                            el que tu esposa sueña desde que se casaron. Ese viaje que pensabas hacer «dentro de unos
+                            años, cuando esté más tranquilo». Cambia lo que dices cuando llega la propuesta.
+                        </p>
+                    </article>
+                    <!-- Scena 3 -->
+                    <article class="vip-scene-card">
+                        <span class="vip-scene-label">Escena 3</span>
+                        <h3>
+                            Dejar de sentirte<br />
+                            culpable
+                        </h3>
+                        <p>
+                            Los viajes dejan de ser un gasto que tienes que justificar. Se convierten en algo que haces
+                            con regularidad porque el presupuesto mensual lo permite. Sin recortar ni renunciar a otras
+                            cosas. Simplemente porque pagas lo que valen, no lo que antes te cobraban.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-scenes-section {
+                background: #ffffff;
+                padding: 85px 20px;
+                text-align: center;
+            }
+
+            .vip-scenes-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(28px, 3.2vw, 42px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #10273d;
+                margin: 0 0 18px;
+            }
+
+            .vip-scenes-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                line-height: 1.5;
+                color: #626674;
+                max-width: 1000px;
+                margin: 0 auto 65px;
+            }
+
+            .vip-scenes-grid {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 35px;
+                max-width: 1100px;
+                margin: 0 auto;
+                align-items: stretch;
+            }
+
+            .vip-scene-card {
+                background: #f7f4ee;
+                border: none;
+                border-radius: 14px;
+                padding: 35px 25px 40px;
+                text-align: center;
+                box-shadow: none;
+                box-sizing: border-box;
+            }
+
+            .vip-scene-label {
+                display: block;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 20px;
+                font-weight: 700;
+                color: #c9a65d;
+                margin-bottom: 30px;
+            }
+
+            .vip-scene-card h3 {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 22px;
+                font-weight: 700;
+                line-height: 1.25;
+                color: #10273d;
+                margin: 0 0 20px;
+            }
+
+            .vip-scene-card p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 1.7;
+                color: #626674;
+                margin: 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-scenes-grid {
+                    gap: 20px;
+                }
+
+                .vip-scene-card {
+                    padding: 30px 20px;
+                }
+
+                .vip-scene-card p {
+                    font-size: 16px;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .vip-scenes-section {
+                    padding: 50px 15px;
+                }
+
+                .vip-scenes-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-scenes-grid {
+                    grid-template-columns: 1fr;
+                    gap: 20px;
+                }
+
+                .vip-scene-card {
+                    padding: 30px 25px;
+                }
+
+                .vip-scene-label {
+                    margin-bottom: 20px;
+                }
+            }
+        </style>
+        <section class="vip-fit-section">
+            <div class="wrap">
+                <h2>Sé sincero contigo mismo antes de decirnos que sí</h2>
+                <p class="vip-fit-subtitle">
+                    Para nosotros es más importante que seas la persona adecuada que sumar una inscripción. Antes de
+                    activar el plan, lee estas dos listas con calma.
+                </p>
+                <div class="vip-fit-grid">
+                    <!-- È per te -->
+                    <article class="vip-fit-card vip-fit-positive">
+                        <h3>
+                            <span>✓</span> Es para ti si...
+                        </h3>
+                        <ul>
+                            <li>
+                                Tienes una lista, aunque sea mental, de lugares que quieres conocer. Y tienes que elegir
+                                solo uno al año por motivos de presupuesto.
+                            </li>
+                            <li>
+                                Cuando organizas un viaje, te gusta hacerlo por tu cuenta. Comparas, eliges y decides
+                                los detalles. No quieres delegarlo a una agencia.
+                            </li>
+                            <li>
+                                Cuando ves un precio, siempre te preguntas «¿será realmente así?». Y te molesta no tener
+                                certezas.
+                            </li>
+                            <li>
+                                Necesitas flexibilidad para pagar: cuotas, cambio de moneda y varias opciones.
+                            </li>
+                            <li>
+                                Te tomas el tiempo de aprender a usar una herramienta nueva si sabes que después te
+                                aportará mucho valor.
+                            </li>
+                        </ul>
+                    </article>
+                    <!-- NON è per te -->
+                    <article class="vip-fit-card vip-fit-negative">
+                        <h3>
+                            <span>✕</span> NO es para ti si...
+                        </h3>
+                        <ul>
+                            <li>
+                                Viajas una vez al año, solo a hoteles económicos cerca de casa. Para ti, el ahorro de
+                                nuestra membresía no tiene sentido.
+                            </li>
+                            <li>
+                                Tus vacaciones son exclusivamente en Airbnb o casas vacacionales individuales. Esas no
+                                están en Travel Advantage.
+                            </li>
+                            <li>
+                                Buscas una agencia que te organice paquetes completos. Nosotros no lo somos y Travel
+                                Advantage no funciona así.
+                            </li>
+                            <li>
+                                No quieres tener una membresía mensual o semestral, independientemente de su importe.
+                            </li>
+                            <li>
+                                Cuando pruebas una plataforma nueva, quieres que funcione perfectamente desde el primer
+                                clic. Travel Advantage es sencilla, pero requiere 10 minutos de exploración inicial.
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-fit-section {
+                background: #f7f4ee;
+                padding: 85px 20px;
+            }
+
+            .vip-fit-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(28px, 3.2vw, 42px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #10273d;
+                text-align: center;
+                margin: 0 0 18px;
+            }
+
+            .vip-fit-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                line-height: 1.5;
+                color: #626674;
+                text-align: center;
+                max-width: 1100px;
+                margin: 0 auto 65px;
+            }
+
+            .vip-fit-grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 55px;
+                max-width: 1100px;
+                margin: 0 auto;
+                align-items: stretch;
+            }
+
+            .vip-fit-card {
+                border-radius: 14px;
+                padding: 40px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+                text-align: left;
+                box-sizing: border-box;
+            }
+
+            .vip-fit-positive {
+                background: #edf5ed;
+                border: 1px solid #b9d8b7;
+            }
+
+            .vip-fit-negative {
+                background: #fcf3f4;
+                border: 1px solid #dec5c5;
+            }
+
+            .vip-fit-card h3 {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 23px;
+                font-weight: 700;
+                line-height: 1.3;
+                color: #10273d;
+                margin: 0 0 30px;
+            }
+
+            .vip-fit-card h3 span {
+                font-size: 25px;
+                font-weight: 500;
+            }
+
+            .vip-fit-positive h3 span {
+                color: #287c55;
+            }
+
+            .vip-fit-negative h3 span {
+                color: #b44444;
+            }
+
+            .vip-fit-card ul {
+                list-style: disc;
+                padding-left: 18px;
+                margin: 0;
+            }
+
+            .vip-fit-card li {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 1.4;
+                color: #626674;
+                margin-bottom: 22px;
+                padding-left: 0;
+            }
+
+            .vip-fit-card li:last-child {
+                margin-bottom: 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-fit-grid {
+                    gap: 25px;
+                }
+
+                .vip-fit-card {
+                    padding: 30px;
+                }
+
+                .vip-fit-card li {
+                    font-size: 16px;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .vip-fit-section {
+                    padding: 50px 15px;
+                }
+
+                .vip-fit-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-fit-grid {
+                    grid-template-columns: 1fr;
+                    gap: 25px;
+                }
+
+                .vip-fit-card {
+                    padding: 30px 25px;
+                }
+
+                .vip-fit-card h3 {
+                    font-size: 21px;
+                }
+            }
+        </style>
+        <section class="vip-plans-section" id="piani">
+            <div class="wrap">
+                <h2>Elige tu Plan VIP</h2>
+                <p class="vip-plans-subtitle">
+                    Dos opciones. Sin costos ocultos. Sin compromiso de permanencia.
+                </p>
+                <div class="vip-plans-grid">
+                    <!-- VIP Mensile -->
+                    <article class="vip-plan-card vip-plan-monthly">
+                        <h3>VIP Mensual</h3>
+                        <p class="vip-plan-description">
+                            Pago mensual
+                        </p>
+                        <div class="vip-plan-price">$19.97</div>
+                        <p class="vip-plan-period">
+                            al mes, renovación automática.<br />
+                            Cancelación libre.
+                        </p>
+                        <ul class="vip-plan-features">
+                            <li>Acceso completo a la plataforma</li>
+                            <li>Garantía del 150% del mejor precio</li>
+                            <li>Créditos de Viaje y asistencia 24/7</li>
+                            <li>Cancela en cualquier momento, sin penalizaciones</li>
+                            <li>Garantía de reembolso total dentro de 14 días</li>
+                        </ul>
+                    </article>
+                    <!-- VIP Semestrale -->
+                    <article class="vip-plan-card vip-plan-semester">
+                        <span class="vip-plan-popular">EL MÁS ELEGIDO</span>
+                        <h3>VIP Semestral</h3>
+                        <p class="vip-plan-description">
+                            Pago único, 6 meses de acceso
+                        </p>
+                        <div class="vip-plan-price">$99,00</div>
+                        <p class="vip-plan-period">
+                            por 6 meses. Equivale a $16,50 al mes.<br />
+                            Ahorro de $20,82 frente al mensual.
+                        </p>
+                        <ul class="vip-plan-features">
+                            <li>Todo lo incluido en el plan mensual</li>
+                            <li>Prioridad en la atención al cliente</li>
+                            <li>Ahorro del 17% frente al plan mensual</li>
+                            <li>
+                                Una sola transacción, sin preocupaciones durante 6 meses
+                            </li>
+                            <li>Garantía de reembolso total dentro de 14 días</li>
+                        </ul>
+                    </article>
+                </div>
+                <!-- Pulsante unico -->
+                <div class="vip-plans-action">
+                    <a class="vip-plans-button"
+                        href="https://vip.traveladvantage.com/ambassador/checkout/vip-M?website=andreabustamantedelgado"
+                        rel="noopener noreferrer" target="_blank">
+
+                        Activa tu Plan VIP <span>→</span>
+                    </a>
+                    <p class="vip-plans-note">
+                        El botón te lleva a la página de pago segura y oficial de Travel Advantage.<br />
+                        En esa página podrás elegir el plan mensual o semestral y completar la activación.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-plans-section {
+                background: #0b1c2b;
+                padding: 85px 20px;
+                scroll-margin-top: 100px;
+            }
+
+            .vip-plans-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(30px, 3.5vw, 44px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #ffffff;
+                text-align: center;
+                margin: 0 0 18px;
+            }
+
+            .vip-plans-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 19px;
+                line-height: 1.5;
+                color: #b6c2ce;
+                text-align: center;
+                margin: 0 auto 75px;
+            }
+
+            .vip-plans-grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 30px;
+                max-width: 1100px;
+                margin: 0 auto;
+                align-items: stretch;
+            }
+
+            .vip-plan-card {
+                position: relative;
+                border-radius: 15px;
+                padding: 40px 42px;
+                text-align: left;
+                box-sizing: border-box;
+            }
+
+            .vip-plan-monthly {
+                background: #152635;
+                border: 2px solid transparent;
+            }
+
+            .vip-plan-semester {
+                background: #112130;
+                border: 2px solid #c9a65d;
+            }
+
+            .vip-plan-popular {
+                position: absolute;
+                top: -15px;
+                right: 40px;
+                background: #c9a65d;
+                color: #10273d;
+                border-radius: 30px;
+                padding: 5px 15px;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 1.8px;
+            }
+
+            .vip-plan-card h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: 30px;
+                font-weight: 800;
+                line-height: 1.3;
+                color: #ffffff;
+                margin: 0 0 12px;
+            }
+
+            .vip-plan-description {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                color: #aab8c5;
+                margin: 0 0 30px;
+            }
+
+            .vip-plan-price {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(42px, 4vw, 52px);
+                font-weight: 800;
+                line-height: 1.2;
+                color: #c9a65d;
+                margin-bottom: 5px;
+            }
+
+            .vip-plan-period {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 18px;
+                line-height: 1.7;
+                color: #b6c2ce;
+                margin: 0 0 35px;
+            }
+
+            .vip-plan-features {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .vip-plan-features li {
+                position: relative;
+                padding-left: 30px;
+                margin-bottom: 18px;
+                font-family: 'Playfair Display', serif;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 1.5;
+                color: #e4e9ef;
+            }
+
+            .vip-plan-features li::before {
+                content: "✓";
+                position: absolute;
+                left: 0;
+                top: 0;
+                color: #c9a65d;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 22px;
+                font-weight: 700;
+            }
+
+            .vip-plan-features li:last-child {
+                margin-bottom: 0;
+            }
+
+            .vip-plans-action {
+                text-align: center;
+                margin-top: 40px;
+            }
+
+            .vip-plans-button {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 25px;
+                width: 100%;
+                max-width: 480px;
+                padding: 18px 30px;
+                background: #c9a65d;
+                color: #0b1c2b;
+                border-radius: 12px;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 20px;
+                font-weight: 700;
+                text-decoration: none;
+                box-sizing: border-box;
+                transition: background 0.2s, transform 0.2s;
+            }
+
+            .vip-plans-button:hover {
+                background: #d8b975;
+                color: #0b1c2b;
+                transform: translateY(-2px);
+            }
+
+            .vip-plans-button span {
+                font-size: 26px;
+            }
+
+            .vip-plans-note {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 16px;
+                font-style: italic;
+                line-height: 1.5;
+                color: #aab8c5;
+                margin: 25px auto 0;
+            }
+
+            @media (max-width: 900px) {
+                .vip-plans-grid {
+                    gap: 25px;
+                }
+
+                .vip-plan-card {
+                    padding: 30px 25px;
+                }
+
+                .vip-plan-features li {
+                    font-size: 16px;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .vip-plans-section {
+                    padding: 50px 15px;
+                }
+
+                .vip-plans-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-plans-grid {
+                    grid-template-columns: 1fr;
+                    gap: 35px;
+                }
+
+                .vip-plan-card {
+                    padding: 30px 25px;
+                }
+
+                .vip-plan-popular {
+                    right: 20px;
+                }
+
+                .vip-plans-button {
+                    font-size: 18px;
+                }
+
+                .vip-plans-note {
+                    font-size: 14px;
+                }
+            }
+        </style>
+        <section class="vip-guarantee-section" id="garanzia">
+            <div class="wrap">
+                <h2>Seguridad total durante 14 días</h2>
+                <p class="vip-guarantee-subtitle">
+                    Queremos que pruebes realmente la plataforma antes de comprometerte.
+                </p>
+                <div class="vip-guarantee-card">
+                    <div class="vip-guarantee-circle">
+                        <strong>14</strong>
+                        <span>DÍAS<br />REEMBOLSO</span>
+                    </div>
+                    <div class="vip-guarantee-content">
+                        <h3>Reembolso total dentro de 14 días</h3>
+                        <p>
+                            Si dentro de los 14 días posteriores a la activación decides que Travel Advantage no es para
+                            ti, contactas al soporte de MWR Life y te reembolsan el 100% de la cuota pagada. Sin
+                            preguntas, justificaciones ni penalizaciones. Es una garantía oficial de la empresa, no una
+                            promesa nuestra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-guarantee-section {
+                background: #f7f4ee;
+                padding: 100px 20px 110px;
+                scroll-margin-top: 100px;
+            }
+
+            .vip-guarantee-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(30px, 3.5vw, 44px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #10273d;
+                text-align: center;
+                margin: 0 0 18px;
+            }
+
+            .vip-guarantee-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 20px;
+                line-height: 1.5;
+                color: #606573;
+                text-align: center;
+                margin: 0 auto 70px;
+            }
+
+            .vip-guarantee-card {
+                display: flex;
+                align-items: center;
+                gap: 45px;
+                max-width: 900px;
+                margin: 0 auto;
+                padding: 40px 45px 55px;
+                background: #ffffff;
+                border: 2px solid #c9a65d;
+                border-radius: 16px;
+                box-sizing: border-box;
+            }
+
+            .vip-guarantee-circle {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+                width: 165px;
+                height: 165px;
+                border-radius: 50%;
+                background: #c9a65d;
+                color: #10273d;
+                text-align: center;
+            }
+
+            .vip-guarantee-circle strong {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 42px;
+                font-weight: 800;
+                line-height: 1.2;
+                margin-bottom: 5px;
+            }
+
+            .vip-guarantee-circle span {
+                font-family: 'Playfair Display', serif;
+                font-size: 17px;
+                font-weight: 800;
+                line-height: 1.25;
+            }
+
+            .vip-guarantee-content {
+                flex: 1;
+                text-align: left;
+            }
+
+            .vip-guarantee-content h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(24px, 2.5vw, 29px);
+                font-weight: 800;
+                line-height: 1.3;
+                color: #10273d;
+                margin: 0 0 15px;
+            }
+
+            .vip-guarantee-content p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 19px;
+                line-height: 1.75;
+                color: #606573;
+                margin: 0;
+            }
+
+            @media (max-width: 700px) {
+
+                .vip-guarantee-section {
+                    padding: 55px 20px;
+                }
+
+                .vip-guarantee-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-guarantee-card {
+                    flex-direction: column;
+                    gap: 25px;
+                    padding: 30px 25px;
+                }
+
+                .vip-guarantee-circle {
+                    width: 140px;
+                    height: 140px;
+                }
+
+                .vip-guarantee-content {
+                    text-align: center;
+                }
+
+                .vip-guarantee-content p {
+                    font-size: 16px;
+                    line-height: 1.7;
+                }
+
+            }
+        </style>
+        <section class="vip-faq-section" id="faq">
+            <div class="wrap">
+                <h2>Las 7 preguntas que nos hacen con frecuencia</h2>
+                <p class="vip-faq-subtitle">
+                    Respuestas directas, incluso antes de ir a la página de pago.
+                </p>
+                <div class="vip-faq-list">
+                    <!-- DOMANDA 1 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Qué sucede inmediatamente después de activar la membresía?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                Recibes un correo de confirmación con las
+                                <strong>credenciales de acceso</strong>
+                                a la plataforma Travel Advantage.
+                            </p>
+                            <p>
+                                Desde ese momento la plataforma está disponible a tu nombre. Entras cuando quieras y
+                                reservas por tu cuenta, tal como lo harías en Booking, pero desde tu cuenta privada.
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 2 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Puedo usar Travel Advantage para vuelos, traslados, actividades y no solo hoteles?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                ¡Por supuesto! Con la membresía VIP tienes acceso a
+                                <strong>9 servicios principales</strong>, no solo a hoteles.
+                            </p>
+                            <p>Puedes utilizar la plataforma para reservar:</p>
+                            <ul>
+                                <li>
+                                    <strong>Vuelos, alquiler de autos y traslados privados.</strong>
+                                </li>
+                                <li>
+                                    <strong>Actividades y excursiones.</strong>
+                                </li>
+                                <li>
+                                    <strong>Servicios adicionales</strong> como visas turísticas, eSIM y seguros
+                                    (médicos y de reserva).
+                                </li>
+                            </ul>
+                            <p>
+                                Recuerda que, mientras los hoteles ofrecen descuentos directos muy elevados, en
+                                servicios como vuelos y autos el ahorro principal proviene del uso de los
+                                <strong>Créditos de Viaje</strong> acumulados, que puedes descontar del precio de
+                                cualquier servicio hasta llegar a 0 €.
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 3 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Qué sucede si quiero cancelar durante los primeros 14 días?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                Envías un correo al soporte de Travel Advantage solicitando la cancelación. Te
+                                <strong>reembolsan el 100%</strong>
+                                de la cuota pagada, sin penalizaciones. La garantía es oficial de la empresa.
+                            </p>
+                            <p>
+                                Después de los 14 días puedes cancelar en cualquier momento, pero ya no se reembolsa la
+                                cuota.
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 4 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Puedo reservar también para otras personas (familia, amigos)?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>Parcialmente.</p>
+                            <p>
+                                La membresía VIP te permite reservar únicamente viajes en los que tú también estarás
+                                presente, y puedes llevar hasta 10 adultos y 6 niños.
+                            </p>
+                            <p>
+                                La gran excepción es el<strong>usuario adicional</strong>
+                                incluido gratuitamente en tu plan: esta persona recibe sus propias credenciales y puede
+                                reservar y viajar con total autonomía, aunque tú no estés presente. El segundo usuario
+                                también puede llevar a 10 adultos y 6 niños.
+                            </p>
+                            <p>
+                                ¡En la práctica obtienes dos cuentas por el precio de una!
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 5 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Cómo funciona la asistencia si tengo problemas durante un viaje?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                Si tienes problemas durante un viaje, dispones de un centro de asistencia multilingüe
+                                activo
+                                <strong>las 24 horas, los 7 días de la semana, los 365 días del año.</strong>
+                            </p>
+                            <p>Así puedes contactarlos:</p>
+                            <ul>
+                                <li>
+                                    <strong>Chat:</strong> Directamente desde la plataforma.
+                                </li>
+                                <li>
+                                    <strong>Teléfono:</strong> Encuentras los números internacionales en la sección
+                                    «Soporte» al final de la página del portal.
+                                </li>
+                                <li>
+                                    <strong>WhatsApp:</strong> Disponible para enviar mensajes.
+                                </li>
+                                <li>
+                                    <strong>Email:</strong> A través de la dirección indicada en el sitio.
+                                </li>
+                            </ul>
+                            <p>
+                                Una ventaja importante es que, mientras estás de viaje, puedes utilizar un
+                                <strong>número de asistencia prioritaria</strong>
+                                para resolver rápidamente cualquier imprevisto.
+                            </p>
+                            <p>
+                                Además, la empresa cuenta con un fondo de garantía Allianz para proteger a los viajeros
+                                en cualquier circunstancia.
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 6 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            Los precios están en dólares. ¿Me cobran en euros?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                La membresía está en dólares, así que al momento del cobro tu tarjeta o cuenta convierte
+                                el importe a euros al tipo de cambio del día. Lo mismo sucede con las reservas
+                                realizadas en dólares.
+                            </p>
+                            <p>
+                                Son operaciones estándar; los bancos italianos gestionan este tipo de transacciones
+                                automáticamente.
+                            </p>
+                            <p>
+                                La plataforma de reservas, en cambio, puede configurarse en la moneda que prefieras,
+                                incluido el euro.
+                            </p>
+                        </div>
+                    </details>
+                    <!-- DOMANDA 7 -->
+                    <details class="vip-faq-item">
+                        <summary>
+                            ¿Travel Advantage es una agencia de viajes?
+                        </summary>
+                        <div class="vip-faq-answer">
+                            <p>
+                                Travel Advantage es una agencia de viajes en línea (OTA) y un operador turístico en
+                                línea.
+                            </p>
+                            <p>
+                                Es una plataforma privada de reservas accesible mediante membresía, debidamente
+                                registrada e inscrita en entidades oficiales como ETOA, ATOUT France e IATA TIDS. Para
+                                garantizar la máxima seguridad, también cuenta con un fondo de garantía contratado con
+                                Allianz.
+                            </p>
+                            <p>
+                                La ventaja es que evitas los márgenes típicos de las plataformas públicas, pero obtienes
+                                la misma solidez y los mismos servicios (asistencia, garantía, fondo Allianz).
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-faq-section {
+                background: #ffffff;
+                padding: 100px 20px;
+                scroll-margin-top: 100px;
+            }
+
+            .vip-faq-section h2 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(30px, 3.5vw, 44px);
+                font-weight: 800;
+                line-height: 1.25;
+                color: #10273d;
+                text-align: center;
+                margin: 0 0 18px;
+            }
+
+            .vip-faq-subtitle {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 20px;
+                line-height: 1.5;
+                color: #606573;
+                text-align: center;
+                margin: 0 auto 65px;
+            }
+
+            .vip-faq-list {
+                max-width: 1050px;
+                margin: 0 auto;
+                display: flex;
+                flex-direction: column;
+                gap: 22px;
+            }
+
+            .vip-faq-item {
+                background: #f7f4ee;
+                border: 1px solid #eeebe5;
+                border-radius: 14px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+                overflow: hidden;
+            }
+
+            .vip-faq-item summary {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 20px;
+                padding: 20px 28px;
+                font-family: 'Playfair Display', serif;
+                font-size: 22px;
+                font-weight: 700;
+                line-height: 1.4;
+                color: #10273d;
+                cursor: pointer;
+                list-style: none;
+            }
+
+            .vip-faq-item summary::-webkit-details-marker {
+                display: none;
+            }
+
+            .vip-faq-item summary::marker {
+                content: "";
+            }
+
+            .vip-faq-item summary::after {
+                content: "";
+                display: block;
+                width: 24px;
+                height: 24px;
+                flex-shrink: 0;
+                border-radius: 50%;
+                background-color: #c9a65d;
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");
+                background-size: 18px;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: transform 0.2s ease;
+            }
+
+            .vip-faq-item[open] summary::after {
+                transform: rotate(180deg);
+            }
+
+            .vip-faq-answer {
+                padding: 0 28px 25px;
+                font-family: 'DM Sans', sans-serif;
+                font-size: 16px;
+                line-height: 1.6;
+                color: #303030;
+                text-align: left;
+            }
+
+            .vip-faq-answer p {
+                margin: 0 0 18px;
+                color: #303030;
+            }
+
+            .vip-faq-answer p:last-child {
+                margin-bottom: 0;
+            }
+
+            .vip-faq-answer ul {
+                list-style: disc;
+                padding-left: 28px;
+                margin: -12px 0 18px;
+            }
+
+            .vip-faq-answer li {
+                margin: 3px 0;
+            }
+
+            .vip-faq-answer strong {
+                font-weight: 700;
+            }
+
+            @media (max-width: 700px) {
+
+                .vip-faq-section {
+                    padding: 55px 15px;
+                }
+
+                .vip-faq-subtitle {
+                    font-size: 16px;
+                    margin-bottom: 35px;
+                }
+
+                .vip-faq-list {
+                    gap: 16px;
+                }
+
+                .vip-faq-item summary {
+                    font-size: 18px;
+                    padding: 18px;
+                    gap: 12px;
+                }
+
+                .vip-faq-answer {
+                    padding: 0 18px 20px;
+                    font-size: 15px;
+                }
+
+                .vip-faq-item summary::after {
+                    width: 22px;
+                    height: 22px;
+                }
+
+            }
+        </style>
+        <section class="vip-about-section" id="chi-sono">
+            <div class="wrap">
+                <h2>Quién está detrás de esta página</h2>
+                <p class="vip-about-subtitle">
+                    Una persona real, apasionada por los viajes.
+                </p>
+                <div class="vip-about-card">
+                    <div class="vip-about-photo">
+                        <img alt="Andrea Bustamante Delgado" loading="lazy" src="images/andrea-viaggi2.jpg" />
+                    </div>
+                    <div class="vip-about-content">
+                        <h3>Andrea Bustamante Delgado</h3>
+                        <span class="vip-about-role">
+                            LIFESTYLE AMBASSADOR · THE TRAVEL LEGENDS
+                        </span>
+                        <p>
+                            Soy Andrea, mamá, ingeniera informática y apasionada por los viajes.
+                        </p>
+                        <p>
+                            Desde que me convertí en mamá he renunciado a muchas cosas, <strong>pero he decidido no
+                                renunciar a viajar.</strong> Mi hijo tiene casi cuatro años y ya ha cruzado dos veces el
+                            océano, visitado varias veces las Islas Canarias, Panamá y Perú.
+                        </p>
+                        <p>
+                            Para mí, tener un viaje planeado significa darle un sentido adicional a los sacrificios y al
+                            esfuerzo de todo el año. Significa tener una meta que alcanzar, algo bonito que esperar, sin
+                            dejar que la vida se convierta en una rutina de trabajo y obligaciones diarias.
+                        </p>
+                        <p>
+                            Quiero que mi hijo crezca con la curiosidad de descubrir el mundo, conocer culturas
+                            diferentes, vivir nuevas experiencias y
+                            <strong>coleccionar recuerdos, no solo objetos.</strong>
+                        </p>
+                        <p>
+                            Precisamente esta filosofía de vida me acercó a Travel Advantage: la posibilidad de viajar
+                            más, optimizando los gastos, y compartir esta oportunidad con quienes, como yo, creen en el
+                            valor de las experiencias.
+                        </p>
+                        <p>
+                            <strong>No soy agente de viajes.</strong>
+                            Soy una mamá que ha decidido hacer de los viajes una prioridad y desea compartir con los
+                            demás una herramienta que utiliza personalmente.
+                        </p>
+                        <a class="btn btn-gold" href="https://wa.me/393881769329" rel="noopener noreferrer"
+                            target="_blank">
+                            Escríbeme por WhatsApp →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <style>
+            .vip-about-section {
+                background: #f7f4ee;
+                padding: 70px 0;
+            }
+
+            .vip-about-section h2 {
+                font-family: 'Playfair Display', serif;
+                color: #10273d;
+                font-size: clamp(32px, 4vw, 52px);
+                text-align: center;
+                margin: 0 0 15px;
+            }
+
+            .vip-about-subtitle {
+                text-align: center;
+                color: #606573;
+                font-size: 19px;
+                margin-bottom: 45px;
+            }
+
+            .vip-about-card {
+                display: grid;
+                grid-template-columns: 300px 1fr;
+                gap: 35px;
+                align-items: center;
+                background: #ffffff;
+                border-radius: 18px;
+                padding: 36px;
+                box-shadow: 0 5px 25px rgba(16, 39, 61, 0.05);
+            }
+
+            .vip-about-photo img {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-radius: 14px;
+            }
+
+            .vip-about-content h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: 26px;
+                color: #10273d;
+                margin: 0 0 12px;
+            }
+
+            .vip-about-role {
+                display: block;
+                color: #c9a65d;
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 2px;
+                margin-bottom: 18px;
+            }
+
+            .vip-about-content p {
+                font-family: 'DM Sans', sans-serif;
+                font-size: 17px;
+                line-height: 1.7;
+                color: #606573;
+                margin: 0 0 18px;
+            }
+
+            .vip-about-content .btn {
+                margin-top: 5px;
+            }
+
+            @media (max-width: 768px) {
+
+                .vip-about-section {
+                    padding: 45px 0;
+                }
+
+                .vip-about-card {
+                    grid-template-columns: 1fr;
+                    padding: 24px;
+                    gap: 25px;
+                }
+
+                .vip-about-photo {
+                    max-width: 320px;
+                    margin: 0 auto;
+                }
+
+                .vip-about-content h3 {
+                    font-size: 24px;
+                }
+
+                .vip-about-content p {
+                    font-size: 16px;
+                }
+
+            }
+        </style>
+        <section class="section dark" id="">
+            <div class="wrap">
+                <h2 class="center">Entonces, ¿nos vemos dentro?</h2>
+                <p class="lead center">Activación inmediata. Catorce días para cambiar de opinión, reembolso total, sin
+                    preguntas. Y si lo necesitas, estamos a un mensaje de distancia.</p>
+                <div class="center"><a class="btn btn-gold"
+                        href="https://vip.traveladvantage.com/ambassador/checkout/vip-M?website=andreabustamantedelgado"
+                        rel="noopener noreferrer" target="_blank">Elige y activa tu Plan VIP →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contatti">
+        <div class="wrap footer-grid">
+            <div>
+                <h3>Andrea <span>| The Travel Legends</span></h3>
+                <p>Un camino en el mundo de los viajes, las experiencias y las posibilidades.</p>
+            </div>
+            <div>
+                <h4>NAVEGACIÓN</h4><a href="es.html">Volver a la página principal</a><a href="#come-funziona">Cómo
+                    funciona</a><a href="#faq">FAQ</a><a href="#video-vip">Video</a><a href="#chi-sono">Quién soy</a>
+            </div>
+            <div>
+                <h4>INFORMACIÓN</h4><a href="https://www.mwrlife.com/" rel="noopener" target="_blank">MWR Life</a>
+            </div>
+        </div>
+        <div class="wrap footer-bottom">
+            <p>The Travel Legends es una comunidad de Ambassadors de MWR Life. Los ingresos que puedan mostrarse en este
+                sitio o en las páginas vinculadas representan el potencial del plan de compensación de MWR Life. Los
+                resultados reales varían significativamente según el esfuerzo individual, la experiencia y el tiempo
+                invertido.</p>
+            <p style="text-align: center;">© <span id="year"></span> Andrea | The Travel Legends — Todos los derechos
+                reservados
+            </p>
+        </div>
+    </footer>
+    <dialog class="travel-dialog" id="guest-dialog"><button aria-label="Cerrar" class="dialog-close"
+            type="button">×</button>
+        <h2>Antes de elegir, prueba la plataforma gratis.</h2>
+        <h3 class="travel-price">PASE DE INVITADO</h3>
+        <p>Compara las tarifas para tus próximas vacaciones.</p>
+        <ul>
+            <li>100% gratuito, sin tarjeta de crédito</li>
+            <li>Sin obligación de suscribirte</li>
+            <li>Compara hoteles y resorts por tu cuenta</li>
+        </ul><a class="btn btn-gold" href="https://free.traveladvantage.com/andreabustamantedelgado"
+            rel="noopener noreferrer" target="_blank">Activa tu Pase de Invitado gratuito →</a><button
+            class="guest-dismiss" type="button">No, gracias, seguiré explorando la página.</button>
+    </dialog>
+    <dialog class="video-dialog" id="vip-dialog"><button aria-label="Cerrar video" class="dialog-close"
+            type="button">×</button>
+        <div class="video-frame" id="vip-player"></div>
+    </dialog>
+    <!-- POPUP GUEST PASS -->
+    <dialog aria-labelledby="guestPassTitle" class="guest-pass-popup" id="guestPassPopup">
+        <button aria-label="Cerrar" class="guest-pass-close" onclick="closeGuestPass()" type="button">
+            ×
+        </button>
+        <h2 id="guestPassTitle">
+            No te quedes solo con las palabras: prueba la plataforma gratis con un
+        </h2>
+        <div class="guest-pass-title">
+            <span>PASE DE INVITADO</span>
+        </div>
+        <p>
+            Antes de elegir una membresía, comprueba por ti mismo cuánto puedes ahorrar en hoteles y resorts frente a
+            los sitios públicos que usas normalmente.
+        </p>
+        <div class="guest-pass-benefits">
+            <p>
+                <strong>✓ 100% gratuito:</strong>
+                no necesitas tarjeta de crédito para activar el Pase.
+            </p>
+            <p>
+                <strong>✓ Sin compromiso:</strong>
+                mira, compara los alojamientos y decide con total libertad.
+            </p>
+            <p>
+                <strong>✓ Comparación real:</strong>
+                comprueba de inmediato la diferencia de tarifas para tus próximos destinos.
+            </p>
+        </div>
+        <a class="guest-pass-button" href="https://free.traveladvantage.com/andreabustamantedelgado"
+            onclick="closeGuestPass()" rel="noopener noreferrer" target="_blank">
+
+            ACTIVA AHORA TU PASE DE INVITADO GRATUITO 🎁
+
+        </a>
+        <button class="guest-pass-decline" onclick="closeGuestPass()" type="button">
+
+            No, gracias, prefiero seguir navegando
+
+        </button>
+    </dialog>
+    <style>
+        .guest-pass-popup {
+            position: fixed;
+            inset: 0;
+            margin: auto;
+            width: min(680px, calc(100% - 30px));
+            max-height: 90dvh;
+            overflow-y: auto;
+            background: #f7f4ee;
+            color: #10273d;
+            padding: 45px 40px 30px;
+            border: 2px solid #10273d;
+            border-radius: 12px;
+            box-shadow: 0 15px 60px rgba(0, 0, 0, 0.35);
+            box-sizing: border-box;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .guest-pass-popup::backdrop {
+            background: rgba(0, 0, 0, 0.65);
+        }
+
+        .guest-pass-close {
+            position: absolute;
+            top: 8px;
+            right: 15px;
+            background: transparent;
+            border: none;
+            color: #10273d;
+            font-size: 38px;
+            line-height: 1;
+            cursor: pointer;
+        }
+
+        .guest-pass-popup h2 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: clamp(24px, 3vw, 35px);
+            font-weight: 500;
+            line-height: 1.4;
+            text-align: center;
+            color: #10273d;
+            margin: 0 0 20px;
+        }
+
+        .guest-pass-title {
+            text-align: center;
+            margin: 0 0 25px;
+        }
+
+        .guest-pass-title span {
+            background: #c9a65d;
+            color: #10273d;
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 800;
+            padding: 2px 8px;
+        }
+
+        .guest-pass-popup p {
+            font-size: 19px;
+            line-height: 1.5;
+            color: #10273d;
+            text-align: left;
+            margin: 0 0 20px;
+        }
+
+        .guest-pass-benefits {
+            margin: 30px 0 40px;
+        }
+
+        .guest-pass-benefits p {
+            margin: 0 0 6px;
+        }
+
+        .guest-pass-benefits strong {
+            background: #c9a65d;
+            color: #10273d;
+            font-weight: 800;
+        }
+
+        .guest-pass-button {
+            display: block;
+            background: #c9a65d;
+            color: #10273d;
+            border: 2px solid #10273d;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            font-size: 20px;
+            font-weight: 800;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .guest-pass-button:hover {
+            background: #dfbd78;
+            color: #10273d;
+        }
+
+        .guest-pass-decline {
+            display: block;
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: #10273d;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            text-align: center;
+            margin-top: 18px;
+            cursor: pointer;
+        }
+
+        .guest-pass-decline:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+
+            .guest-pass-popup {
+                padding: 40px 22px 25px;
+            }
+
+            .guest-pass-popup p {
+                font-size: 16px;
+            }
+
+            .guest-pass-benefits {
+                margin: 25px 0;
+            }
+
+            .guest-pass-button {
+                font-size: 16px;
+                padding: 16px 12px;
+            }
+
+            .guest-pass-decline {
+                font-size: 13px;
+            }
+
+        }
+    </style>
+    <script>
+
+        (() => {
+
+            const popup = document.getElementById("guestPassPopup");
+            const startTime = Date.now();
+
+            let plansReached = false;
+            let popupShown = false;
+            let videoPlayer = null;
+            let videoReady = false;
+            let videoFrame = null;
+
+            const sessionKey = "guestPassPopupShown";
+
+            // Verifica se il popup è già stato mostrato
+            try {
+                popupShown = sessionStorage.getItem(sessionKey) === "true";
+            } catch (e) { }
+
+            // Chiusura del popup
+            window.closeGuestPass = function () {
+                if (popup.open) {
+                    popup.close();
+                }
+            };
+
+            // Controllo della sezione dei piani VIP
+            const plansSection = document.getElementById("piani");
+
+            if (plansSection) {
+
+                const observer = new IntersectionObserver(entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+                            plansReached = true;
+                            checkGuestPass();
+                        }
+
+                    });
+
+                }, {
+                    threshold: 0.15
+                });
+
+                observer.observe(plansSection);
+
+            }
+
+            // Caricamento delle API YouTube
+            if (!window.YT || !window.YT.Player) {
+
+                const script = document.createElement("script");
+                script.src = "https://www.youtube.com/iframe_api";
+                document.head.appendChild(script);
+
+            }
+
+            // Individua il video VIP, anche se caricato dopo il click
+            function connectYouTubePlayer() {
+
+                const iframe = document.querySelector(
+                    'iframe[src*="VLDywlfGYjs"]'
+                );
+
+                if (!iframe) {
+                    videoFrame = null;
+                    videoPlayer = null;
+                    videoReady = false;
+                    return;
+                }
+
+                if (videoFrame !== iframe) {
+
+                    videoFrame = iframe;
+                    videoPlayer = null;
+                    videoReady = false;
+
+                    const url = new URL(iframe.src);
+
+                    if (url.searchParams.get("enablejsapi") !== "1") {
+                        url.searchParams.set("enablejsapi", "1");
+                        url.searchParams.set("origin", window.location.origin);
+                        iframe.src = url.toString();
+                    }
+
+                }
+
+                if (videoPlayer || !window.YT || !window.YT.Player) {
+                    return;
+                }
+
+                videoPlayer = new YT.Player(iframe, {
+
+                    events: {
+
+                        onReady: function () {
+                            videoReady = true;
+                        },
+
+                        onStateChange: function () {
+                            checkGuestPass();
+                        }
+
+                    }
+
+                });
+
+            }
+
+            // Controlla se il video è in riproduzione
+            function isVideoPlaying() {
+
+                if (!videoFrame) {
+                    return false;
+                }
+
+                // Aspetta se il player non è ancora pronto
+                if (!videoReady || !videoPlayer) {
+                    return true;
+                }
+
+                try {
+
+                    const state = videoPlayer.getPlayerState();
+
+                    return state === YT.PlayerState.PLAYING ||
+                        state === YT.PlayerState.BUFFERING ||
+                        state === YT.PlayerState.UNSTARTED;
+
+                } catch (e) {
+                    return true;
+                }
+
+            }
+
+            // Controlla la modalità schermo intero
+            function isFullscreen() {
+
+                return Boolean(
+                    document.fullscreenElement ||
+                    document.webkitFullscreenElement ||
+                    document.webkitIsFullScreen
+                );
+
+            }
+
+            // Apertura del popup
+            function showGuestPass() {
+
+                if (popupShown || popup.open) {
+                    return;
+                }
+
+                popup.showModal();
+                popupShown = true;
+
+                try {
+                    sessionStorage.setItem(sessionKey, "true");
+                } catch (e) { }
+
+            }
+
+            // Controllo delle condizioni
+            function checkGuestPass() {
+
+                if (popupShown || document.hidden) {
+                    return;
+                }
+
+                connectYouTubePlayer();
+
+                if (isVideoPlaying() || isFullscreen()) {
+                    return;
+                }
+
+                const elapsedSeconds = (Date.now() - startTime) / 1000;
+
+                // Dopo almeno 60 secondi, se ha raggiunto i piani VIP
+                if (elapsedSeconds >= 45 && plansReached) {
+                    showGuestPass();
+                    return;
+                }
+
+                // Dopo 120 secondi, indipendentemente dallo scorrimento
+                if (elapsedSeconds >= 120) {
+                    showGuestPass();
+                }
+
+            }
+
+            // Controllo automatico ogni secondo
+            const guestPassTimer = setInterval(() => {
+
+                if (popupShown) {
+                    clearInterval(guestPassTimer);
+                    return;
+                }
+
+                checkGuestPass();
+
+            }, 1000);
+
+        })();
+
+    </script>
+</body>
+
+</html>
