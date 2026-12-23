@@ -681,6 +681,58 @@ window.registraSezione("comunicazione", `
   obbligatoriamente a un video.
 </div>
 
+
+<div class="cm-note">
+  <strong>🎓 Vuoi approfondire queste tecniche?</strong>
+  <p>
+    Segui la formazione pratica dedicata a
+    invito, presentazione, edificazione e closing.
+  </p>
+  <a href="#formazione-invito-closing"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Vai alla formazione completa →
+  </a>
+</div>
+
+
+<div class="cm-note">
+  <strong>💬 Vuoi imparare a gestire le obiezioni?</strong>
+  <p>
+    Scopri come affrontare i dubbi più comuni,
+    rispondere con empatia e comunicare
+    senza essere insistente.
+  </p>
+  <a href="#formazione-obiezioni"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Vai alla formazione sulle obiezioni →
+  </a>
+</div>
+
+
+<div class="cm-note">
+  <strong>🗣️ Comunicazione corretta: cosa dire e cosa evitare</strong>
+  <p>
+    Scopri gli errori più comuni nella comunicazione,
+    come presentare Travel Advantage correttamente
+    e quali espressioni utilizzare o evitare.
+  </p>
+  <a href="#formazione-comunicazione-corretta"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Vai alla formazione sulla comunicazione →
+  </a>
+</div>
+
+
+
 <!-- INVITO -->
 
 <h3 class="cm-title">

@@ -286,6 +286,58 @@ window.registraSezione("comunicazione", `
   sin obligarla a ver un video primero.
 </div>
 
+
+<div class="cm-note">
+  <strong>🎓 ¿Quieres aprender más sobre estas técnicas?</strong>
+  <p>
+    Descubre la formación práctica sobre
+    invitación, presentación, edificación y cierre.
+  </p>
+  <a href="#formazione-invito-closing"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Ir a la formación completa →
+  </a>
+</div>
+
+
+<div class="cm-note">
+  <strong>💬 ¿Quieres aprender a manejar las objeciones?</strong>
+  <p>
+    Descubre cómo responder a las dudas más comunes,
+    comunicarte con empatía y resolver inquietudes
+    sin presionar a nadie.
+  </p>
+  <a href="#formazione-obiezioni"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Ir a la formación sobre objeciones →
+  </a>
+</div>
+
+
+<div class="cm-note">
+  <strong>🗣️ Comunicación correcta: qué decir y qué evitar</strong>
+  <p>
+    Descubre los errores más comunes al comunicar,
+    cómo presentar Travel Advantage correctamente
+    y qué expresiones conviene utilizar o evitar.
+  </p>
+  <a href="#formazione-comunicazione-corretta"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Ir a la formación sobre comunicación →
+  </a>
+</div>
+
+
+
 <!-- INVITACIÓN GO PRO -->
 
 <h3 class="cm-title">🎥 4. La fórmula de invitación «Go Pro»</h3>

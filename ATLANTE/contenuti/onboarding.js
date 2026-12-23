@@ -758,6 +758,23 @@ window.registraSezione("onboarding", `
       </div>
     </div>
 
+    <div class="cm-note">
+  <strong>🎯 Vision Board e Obiettivi</strong>
+  <p>
+    Impara a definire i tuoi obiettivi personali e professionali,
+    creare la tua Vision Board e trasformare i tuoi sogni
+    in un piano di azione concreto, attraverso la pianificazione
+    e il monitoraggio delle attività quotidiane.
+  </p>
+  <a href="#formazione-vision-board"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Vai alla formazione Vision Board e Obiettivi →
+  </a>
+</div>
+
     <div class="ob-step">
       <div class="ob-step-num">3</div>
       <div class="ob-step-body">

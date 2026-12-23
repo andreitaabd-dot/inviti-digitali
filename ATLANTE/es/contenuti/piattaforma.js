@@ -510,6 +510,22 @@ window.registraSezione("piattaforma", `
 
   </div>
 
+  <div class="eco-note">
+  <strong>🌍 Formación sobre la plataforma Travel Advantage</strong>
+  <p>
+    Aprende a utilizar la plataforma, explorar todas
+    sus funcionalidades, realizar búsquedas, comparar
+    precios y aprovechar al máximo los beneficios disponibles.
+  </p>
+  <a href="#formazione-piattaforma"
+     style="display:inline-block;margin-top:10px;
+            padding:11px 17px;border-radius:10px;
+            background:#0c8b96;color:white;
+            text-decoration:none;font-weight:700;">
+    📚 Ir a la formación sobre la plataforma →
+  </a>
+</div>
+
   <h3 class="eco-title">🔄 ¿Cómo funciona el modelo comercial?</h3>
 
   <div class="eco-chain">
