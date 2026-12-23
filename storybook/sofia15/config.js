@@ -5,7 +5,7 @@ const INVITO_CONFIG = {
   ========================= */
 
   meta: {
-    title: "I miei 15 anni - Sofía Sánchez Estacio",
+    title: "I miei 15 anni - Sofia Sanchez Estacio",
     description: "23 gennaio 2027 · Ti aspettiamo per festeggiare i miei 15 anni!",
     image: "https://invitiwow.com/storybook/sofia15/preview.jpg?v=1",
     url: "https://invitiwow.com/storybook/sofia15/"
@@ -67,7 +67,7 @@ const INVITO_CONFIG = {
   ========================= */
 
   evento: {
-    nome: "Sofía Sánchez Estacio",
+    nome: "Sofia Sanchez Estacio",
     occasione: "I miei 15 anni",
 
     giorno: "23",
@@ -83,7 +83,7 @@ const INVITO_CONFIG = {
 
   whatsapp: {
     numero: "393519525569",
-    messaggio: "Ciao! Confermo la mia presenza alla festa per i 15 anni di Sofía del 23 gennaio.",
+    messaggio: "Ciao! Confermo la mia presenza alla festa per i 15 anni di Sofia del 23 gennaio.",
     testoPulsante: "Conferma la presenza"
   },
 
@@ -116,7 +116,7 @@ const INVITO_CONFIG = {
       foto: "hero.jpg",
 
       titolo: "I miei 15 anni",
-      nome: "Sofía Sánchez Estacio",
+      nome: "Sofia Sanchez Estacio",
       frase: "Un sogno, un’emozione e un giorno indimenticabile da celebrare.",
 
       animazione: "fade",
@@ -257,7 +257,7 @@ testo: "",
         },
         {
           ora: "20:30",
-          titolo: "Arrivo di Sofía in limousine",
+          titolo: "Arrivo di Sofia in limousine",
           descrizione: "",
           icona: "🚘"
         },
@@ -269,7 +269,7 @@ testo: "",
         },
         {
           ora: "21:00",
-          titolo: "Dedica a Sofía",
+          titolo: "Dedica a Sofia",
           descrizione: "Da parte del papà e della nonna",
           icona: "💖"
         },
@@ -457,7 +457,7 @@ testo: "",
       card: "final-card.png",
       foto: "finale.jpg",
 
-      titolo: "Sofía",
+      titolo: "Sofia",
       frase: "Ti aspettiamo per condividere insieme questo giorno indimenticabile!",
 
       animazione: "fade",
